@@ -29,7 +29,7 @@ The dashboard also includes interactive filters that allow users to explore the 
 • Product placement can impact customer purchasing behavior.
 
 ## Dashboard Preview
-
+![Retail Sales Dashboard](Tableau_sales_Dashboard.png)
 
 
 ## Purpose
